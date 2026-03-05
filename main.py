@@ -39,6 +39,11 @@ class Parc:
 
 #creation d'un objet parc avec la capacite de 3 voiture
 p1=Parc(02,"1055 bancroft",3)
+#creation des voitures
+v1=Voiture(1158,"toyota","blue")
+v2=Voiture(1148,"BMW","gris")
+v3=Voiture(1158,"Ford","blanc")
+
 
 
 
