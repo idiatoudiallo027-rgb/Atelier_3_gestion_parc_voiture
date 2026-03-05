@@ -29,6 +29,11 @@ class Parc:
         else:
             self.listeVoiture.remove(voiture)
             print(f"{voiture.matricule}  a ete retirer du parc")
+    def calculNbre_place_libre(self):
+        place_libre=self.capacite - len(self.listeVoiture)
+        print(f"le nombre de place libre est: {place_libre}")
+        return place_libre
+
 
 
 
