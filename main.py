@@ -38,15 +38,19 @@ class Parc:
         return place_libre
 
 #creation d'un objet parc avec la capacite de 3 voiture
-p1=Parc(02,"1055 bancroft",3)
+p1=Parc(2,"1055 bancroft",3)
 #creation des voitures
 v1=Voiture(1158,"toyota","blue")
 v2=Voiture(1148,"BMW","gris")
 v3=Voiture(1158,"Ford","blanc")
- #entrer les voitures dans le parc et verifier la capacite
- p1.entrer_voiture(v1)
- p1.entrer_voiture(v2)
- p1.entrer_voiture(v3)
+#entrer les voitures dans le parc et verifier la capacite
+p1.entrer_voiture(v1)
+p1.entrer_voiture(v2)
+p1.entrer_voiture(v3)
+
+#sortir une voiture dans le parc et afficher les places libres
+p1.sortir_voiture(v1)
+
 
 
 
