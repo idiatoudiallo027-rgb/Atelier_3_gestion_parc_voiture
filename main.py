@@ -23,6 +23,12 @@ class Parc:
         else:
             self.listeVoiture.append(voiture)
             print(f"{voiture.matricule} est entree dans le parc")
+    def sortir_voiture(self,voiture):
+        if voiture not in self.listeVoiture:
+            print("cette voiture ne se trouve pas dans le parc")
+        else:
+            self.listeVoiture.remove(voiture)
+            print(f"{voiture.matricule}  a ete retirer du parc")
 
 
 
