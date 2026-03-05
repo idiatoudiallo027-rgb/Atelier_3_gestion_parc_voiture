@@ -43,6 +43,10 @@ p1=Parc(02,"1055 bancroft",3)
 v1=Voiture(1158,"toyota","blue")
 v2=Voiture(1148,"BMW","gris")
 v3=Voiture(1158,"Ford","blanc")
+ #entrer les voitures dans le parc et verifier la capacite
+ p1.entrer_voiture(v1)
+ p1.entrer_voiture(v2)
+ p1.entrer_voiture(v3)
 
 
 
