@@ -23,16 +23,24 @@ class Parc:
         else:
             self.listeVoiture.append(voiture)
             print(f"{voiture.matricule} est entree dans le parc")
+
     def sortir_voiture(self,voiture):
         if voiture not in self.listeVoiture:
             print("cette voiture ne se trouve pas dans le parc")
         else:
             self.listeVoiture.remove(voiture)
             print(f"{voiture.matricule}  a ete retirer du parc")
+            self.calculNbre_place_libre()
+
     def calculNbre_place_libre(self):
         place_libre=self.capacite - len(self.listeVoiture)
         print(f"le nombre de place libre est: {place_libre}")
         return place_libre
+
+#creation d'un objet parc avec la capacite de 3 voiture
+p1=Parc(02,"1055 bancroft",3)
+
+
 
 
 
